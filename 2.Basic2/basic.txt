@@ -1,0 +1,2 @@
+1.make sure App.jsx is in the src folder and sart with capital letter.
+2.to run the app use npm run dev.
