@@ -1,23 +1,17 @@
+import "./Navbar.css";
+
+
 function Navbar() {
     return (
-        <div style={{
-            border: '2px solid black',
-            padding: '0px 45px',
-            display: 'flex',
-            justifyContent: 'space-between',
-            alignContent: 'center'
-        }}>
-            <h1>React Pratice</h1>
-            <nav style={{
-                display: 'flex',
-                justifyContent: 'space-between',
-                alignItems:'center',
-                gap:'15px'
-            }}>
-                <a style={{textDecoration:'none'}} href="">Component</a>
-                <a style={{textDecoration:'none'}} href="">Docs</a>
+        <div className="navbar">
+            <h2>React Practice</h2>
+            <nav className="nav-links">
+                <a href="#">Components</a>
+                <a href="#">Docs</a>
             </nav>
         </div>
     )
 }
+
+
 export default Navbar;
