@@ -1,10 +1,8 @@
 import "./Hero.css";
 
-
 function Hero() {
     return (
         <section className="hero">
-
             <div className="hero-content">
 
                 <h1>Learn React by building components</h1>
@@ -14,30 +12,30 @@ function Hero() {
 
             </div>
 
-            <div className="hero-leftSide-box">
+            <div className="hero-rightSide-box">
+                <div className="rightSide-header"></div>
 
-                <div className="leftSide-header"></div>
-                <div className="leftSide-body">
+                <div className="rightSide-body">
 
-                    <div className="leftSide-sidebar"></div>
-                    <div className="leftSide-content">
+                    <div className="rightSide-sidebar"></div>
 
-                        <div className="leftSide-inner-top">
+                    <div className="rightSide-content">
+
+                        <div className="rightSide-inner-top">
                             <div className="illustration-box"></div>
                             <div className="illustration-box"></div>
                         </div>
 
-                        <div className="leftSide-inner-bottom">
-                            <div className="leftSide-pill"></div>
+                        <div className="rightSide-inner-bottom">
+                            <div className="rightSide-pill"></div>
                         </div>
 
                     </div>
+
                 </div>
 
             </div>
-
         </section>
     )
 }
-
 export default Hero;
