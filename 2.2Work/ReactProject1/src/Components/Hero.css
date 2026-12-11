@@ -1,0 +1,117 @@
+.hero {
+    /* border: 2px solid black; */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 48px 45px;
+    max-width: 1120px;
+    margin: 0 auto;
+    gap: 24px;
+}
+
+/* Heading and paragraph section */
+
+.hero-content {
+    /* border: 2px solid brown; */
+    width: 55%;
+    max-width: 530px;
+}
+
+.hero-content h1 {
+    font-size: 40px;
+    font-weight: 700;
+    line-height: 1.15;
+    color: #171923;
+    margin: 0;
+}
+
+.hero-content p {
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 1.5;
+    color: #171923;
+    margin: 12px 0 0 0;
+}
+
+/* Outer illustration container */
+
+.hero-leftSide-box {
+    width: 380px;
+    height: 250px;
+    background-color: white;
+    border: 2px solid #c5c7d5;
+    border-radius: 18px;
+    padding: 18px;
+}
+
+/* Blue horizontal bar */
+
+.leftSide-header {
+    height: 40px;
+    background-color: #3445be;
+    border-radius: 8px;
+}
+
+/* Container below the blue bar */
+
+.leftSide-body {
+    display: flex;
+    gap: 14px;
+    margin-top: 14px;
+}
+
+/* Sidebar */
+
+.leftSide-sidebar {
+    width: 100px;
+    height: 156px;
+    background-color: #dfe3f7;
+    border: 2px solid #c5c7d5;
+    border-radius: 8px;
+}
+
+/* Right content container */
+
+.leftSide-content {
+    flex-grow: 1;
+}
+
+/* Container for the two upper boxes */
+
+.leftSide-inner-top {
+    display: flex;
+    gap: 14px;
+}
+
+/* Individual upper boxes */
+
+.illustration-box {
+    flex: 1;
+    height: 71px;
+    background-color: #eef0fa;
+    border: 2px solid #c5c7d5;
+    border-radius: 8px;
+}
+
+/* Bottom rectangular box */
+
+.leftSide-inner-bottom {
+    height: 71px;
+    background-color: #dfe3f7;
+    border: 2px solid #c5c7d5;
+    border-radius: 8px;
+    margin-top: 14px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Blue pill-shaped box */
+
+.leftSide-pill {
+    width: 90px;
+    height: 28px;
+    background-color: #3445be;
+    border-radius: 20px;
+}
