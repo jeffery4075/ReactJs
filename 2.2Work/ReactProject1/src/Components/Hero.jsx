@@ -7,7 +7,7 @@ function Hero() {
 
                 <h1>Learn React by building components</h1>
                 <p>Five small components to build, from a button to a modal.
-                    Try each demo,then write your own version.
+                    Try each demo, then write your own version.
                 </p>
 
             </div>
