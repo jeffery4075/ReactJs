@@ -1,0 +1,17 @@
+Student Profile Management
+
+Create a Student Profile Management application using a single React Class Component.
+Requirements
+1. Create a class component named StudentProfile.
+2. Initialize the following state variables inside the constructor:
+   - name – "Anu"
+   - course – "MERN Stack"
+   - isEnrolled – true
+3. Display the heading Student Profile.
+4. Display student name, course name and enrollment status.
+5. Add an Edit Name button to change the student name.
+6. Add a Change Course button to change the course to "Python".
+7. Add a Toggle Enrollment button to change enrollment status between Enrolled and Not Enrolled.
+8. Use componentDidMount() to display a message when the component loads.
+9. Use componentDidUpdate() to display previous and current student details whenever the state changes.
+10. Use componentWillUnmount() to display a message when the component is removed.
