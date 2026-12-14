@@ -1,2 +1,12 @@
 1.make sure App.jsx is in the src folder and sart with capital letter.
 2.to run the app use npm run dev.
+
+Q.driff between app.jsx and main.jsx?
+
+Q.driff between package.json and package-lock.json?
+
+A.package.json
+  The file contain the project's metadata, dependencies, and scripts.
+A.package-lock.json
+  => The file contain the exact versions of all dependencies and their sub-dependencies.
+  => All details of the files and folders that are installed in the node_modules folder.
