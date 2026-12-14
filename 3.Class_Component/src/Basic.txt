@@ -1,0 +1,10 @@
+Q.take component from react?
+  => 2 ways to get component from react.
+        1. import React, {Component} from 'react';
+            this is destructuring way to get component from react.
+        2. import React from 'react';
+           class App extends React.Component{}
+
+
+Q.what is render?
+    =>to method to show UI
