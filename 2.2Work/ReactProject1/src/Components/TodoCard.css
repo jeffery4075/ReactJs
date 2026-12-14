@@ -1,0 +1,33 @@
+.todo-demo {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 12px;
+    padding: 12px;
+}
+
+.todo-controls {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.todo-controls input {
+    flex: 1;
+    min-width: 0;
+    padding: 10px;
+    border: 1px solid #999999;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+.todo-controls button {
+    padding: 10px 14px;
+}
+
+.todo-list {
+    padding-left: 18px;
+    font-size: 14px;
+    line-height: 1.6;
+    color: #171923;
+}

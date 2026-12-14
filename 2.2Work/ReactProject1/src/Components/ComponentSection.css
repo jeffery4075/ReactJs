@@ -1,0 +1,9 @@
+.component-section {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    gap: 20px;
+
+    max-width: 1500px;
+    margin: 0 auto;
+    padding: 0 170px 48px 100px;
+}

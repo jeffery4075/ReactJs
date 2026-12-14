@@ -1,0 +1,67 @@
+.component-card {
+    border: 1px solid #e0e0e0;
+    width: 260px;
+    background-color: white;
+    border-radius: 14px;
+    padding: 18px;
+}
+
+.card-demo {
+    background-color: #eef0fa;
+    border-radius: 8px;
+    height: 160px;
+}
+
+.card-demo button {
+    border: 1px solid #3445be;
+    padding: 10px 20px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.primary-button {
+    background-color: #3445be;
+    color: white;
+}
+
+.outline-button {
+    background-color: white;
+    color: #3445be;
+}
+
+.primary-button:hover {
+    background-color: #2939a5;
+}
+
+.outline-button:hover {
+    background-color: #dfe3f7;
+}
+
+.card-description {
+    margin-top: 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.card-description h3 {
+    font-size: 20px;
+    font-weight: 700;
+    color: #171923;
+}
+
+.card-description p {
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 1.5;
+    color: #444444;
+}
+
+.card-description a {
+    font-size: 14px;
+    font-weight: 500;
+    color: #3445be;
+    text-decoration: underline;
+}

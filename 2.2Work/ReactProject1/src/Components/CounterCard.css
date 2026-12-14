@@ -1,0 +1,23 @@
+.counter-demo {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+.counter-value {
+    font-size: 40px;
+    font-weight: 700;
+    color: #171923;
+    line-height: 1;
+}
+
+.counter-controls {
+    display: flex;
+    gap: 8px;
+}
+
+.counter-controls button {
+    width: 56px;
+}

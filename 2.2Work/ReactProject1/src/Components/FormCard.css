@@ -1,0 +1,26 @@
+.form-demo {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 8px;
+    padding: 12px;
+}
+
+.form-demo label {
+    font-size: 14px;
+    font-weight: 600;
+    color: #171923;
+}
+
+.form-demo input {
+    padding: 10px;
+    border: 1px solid #999999;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+.form-message {
+    font-size: 14px;
+    color: #171923;
+    text-align: center;
+}
