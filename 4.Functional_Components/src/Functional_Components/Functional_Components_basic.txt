@@ -1,0 +1,20 @@
+React hooks
+=>  are special built-in functions that allow functional components to use React features such as
+    state, lifecycle methods, context, and performance optimization.
+
+Drifferent types of hooks:
+1. useState() :- 
+2. useEffect() :-
+3. useContext() :-
+4. useMemo() :-
+5. useCallback() :-
+6. useRef() :-
+7. useLayoutEffect() :-
+8. useReducer() :-
+
+
+
+
+
+
+
