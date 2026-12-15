@@ -1,0 +1,36 @@
+.student-profile {
+    max-width: 450px;
+    margin: 80px auto;
+    padding: 25px;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.student-profile h1 {
+    text-align: center;
+    color: #263449;
+    margin-bottom: 25px;
+}
+
+.student-profile p {
+    font-size: 16px;
+    color: #374151;
+    margin-bottom: 15px;
+}
+
+.student-profile button {
+    background-color: #2563eb;
+    color: white;
+    padding: 10px 12px;
+    margin-right: 5px;
+    margin-top: 10px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+
+}
+
+.student-profile button:hover {
+    background-color: #1d4ed8;
+}
