@@ -1,0 +1,12 @@
+React router dom:
+=>  official client side routing libaray for reat web applications allwoing oyu to built multi page experiance 
+    inside  a single page applications without triggering full browser reloads.
+
+Browser router
+    it is a components that enables client side routing in a react application using the browsers url
+
+npm i react-router-dom
+
+3.Routes => is a components that groups multiple route components in a react applications
+4.Route => is a component that defines the relasionship between a url path and a react component to be rendered
+
