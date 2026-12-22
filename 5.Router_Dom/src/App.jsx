@@ -6,6 +6,7 @@ import Home from './Link/Home.jsx'
 import Navbar from './Link/Navbar.jsx'
 import UseNavigateHook from './Use_Navigate/UseNavigateHook.jsx'
 import UseParamsHook from './Use_Param/UseParamsHook.jsx'
+import NestedRouting from './Nested_Routing/NestedRouting.jsx'
 
 
 function App(){
@@ -16,10 +17,17 @@ function App(){
         {/* <Route path="/" element = {<ButtonTask/>} />
         <Route path="/counter" element = {<Counter/>} /> */}
         <Route path="/" element = { <Navbar/>}/>
-        <Route path="/Home" element = {<Home/>} />
-        <Route path="/About" element = {<About/>} />
+        {/* <Route path="/Home" element = {<Home/>} />
+        <Route path="/About" element = {<About/>} /> */}
         <Route path='/UseNavigateHook' element = {<UseNavigateHook/>} />
         <Route path='/dynamic/:id' element = {<UseParamsHook/>} />
+
+        <Route path='/navbar' element={<NestedRouting/>}>
+          {/* <Route path='Home' element={<Home/>}/> */}
+          <Route index element= {<Home/>} />
+          <Route path='About' element={<About/>}/>
+          
+        </Route>
       </Routes>
       
       </BrowserRouter>
