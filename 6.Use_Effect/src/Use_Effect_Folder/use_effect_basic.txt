@@ -1,0 +1,10 @@
+useEffect 
+
+=> it is react hook used to perform side effect in functional compoenets.
+
+Syntax:-
+        useEffect( () => {
+            // code
+        },[])
+
+=> [] this array is called dependency array.
