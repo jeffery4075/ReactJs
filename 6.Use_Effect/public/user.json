@@ -1,0 +1,72 @@
+[
+  {
+    "name": "John",
+    "email":"jhon@example.com",
+    "phone":"9745864907",
+    "age":"30",
+    "image":"Jhon.jpg"
+  },
+  {
+    "name": "Luke",
+    "email":"Luke@example.com",
+    "phone":"9745864957",
+    "age":"32",
+    "image":"Luke.jpg"
+  },
+  {
+    "name": "Mike",
+    "email":"Mike@example.com",
+    "phone":"9745867907",
+    "age":"35",
+    "image":"Mike.jpg"
+  },
+  {
+    "name": "Alice",
+    "email":"Alice@example.com",
+    "phone":"9745564907",
+    "age":"40",
+    "image":"Alice.jpg"
+  },
+  {
+    "name": "Stella",
+    "email":"Stella@example.com",
+    "phone":"9845864907",
+    "age":"26",
+    "image":"Stella.jpg"
+  },
+  {
+    "name": "Hella",
+    "email":"Hella@example.com",
+    "phone":"9741864907",
+    "age":"29",
+    "image":"Hella.jpg"
+  },
+  {
+    "name": "Joseph",
+    "email":"Joseph@example.com",
+    "phone":"9755864907",
+    "age":"23",
+    "image":"Joseph.jpg"
+  },
+  {
+    "name": "Jeffery",
+    "email":"Jeffery@example.com",
+    "phone":"9785864907",
+    "age":"42",
+    "image":"Jeffery.jpg"
+  },
+  {
+    "name": "Stanly",
+    "email":"Stanly@example.com",
+    "phone":"9745844907",
+    "age":"36",
+    "image":"Stanly.jpg"
+  },
+  {
+    "name": "Riya",
+    "email":"Riya@example.com",
+    "phone":"9745364907",
+    "age":"33",
+    "image":"Riya.jpg"
+  }
+]
