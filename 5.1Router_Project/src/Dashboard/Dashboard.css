@@ -18,8 +18,9 @@
 .dashboard-links {
     display: flex;
     flex-direction: column;
-    gap: 20px;
-    margin-bottom: 30px;
+    /* gap: 5px; */
+    margin-bottom: 12px;
+    margin-top: 10px;
 }
 
 .dashboard-links a {
